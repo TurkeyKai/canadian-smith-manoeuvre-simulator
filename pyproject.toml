@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-smith-manoeuvre-simulator"
+version = "0.1.0"
+description = "Zero-dependency Canadian Smith Manoeuvre mortgage-to-HELOC tax-deductible investing simulator with local LM Studio advisor."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+canadian-smith-manoeuvre-simulator = "smith_manoeuvre.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
